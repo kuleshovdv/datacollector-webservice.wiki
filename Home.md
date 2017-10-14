@@ -1,0 +1,23 @@
+# Installation
+
+Preferably to install this script on Linux. Whet it works as daemon.
+Before install necessary packages
+
+`pip install cherrypy psycopg2 qrcode pillow`
+
+Install this script
+`git clone https://github.com/kuleshovdv/datacollector-webservice
+chmod +x datacollector-webservice/*.py`
+
+#Configure
+
+Create PostgreSQL data base.
+Edit config.ini file - setup data base connection parameters and web service URL.
+
+#Run
+
+`.\dcwebservice.py`
+
+#Stop
+
+`kill $(cat webservice.ini)`
