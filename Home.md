@@ -8,6 +8,7 @@ Before install necessary packages
 Install this script
 
 `git clone https://github.com/kuleshovdv/datacollector-webservice`
+
 `chmod +x datacollector-webservice/*.py`
 
 # Configure
