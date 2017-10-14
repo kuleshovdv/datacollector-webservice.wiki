@@ -9,15 +9,15 @@ Install this script
 `git clone https://github.com/kuleshovdv/datacollector-webservice
 chmod +x datacollector-webservice/*.py`
 
-#Configure
+# Configure
 
 Create PostgreSQL data base.
 Edit config.ini file - setup data base connection parameters and web service URL.
 
-#Run
+# Run
 
 `.\dcwebservice.py`
 
-#Stop
+# Stop
 
 `kill $(cat webservice.ini)`
