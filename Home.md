@@ -6,8 +6,8 @@ Before install necessary packages
 `pip install cherrypy psycopg2 qrcode pillow`
 
 Install this script
-`git clone https://github.com/kuleshovdv/datacollector-webservice
-chmod +x datacollector-webservice/*.py`
+`git clone https://github.com/kuleshovdv/datacollector-webservice`
+`chmod +x datacollector-webservice/*.py`
 
 # Configure
 
