@@ -9,6 +9,8 @@ Install this script
 
 `git clone https://github.com/kuleshovdv/datacollector-webservice`
 
+## Linux
+
 `chmod +x datacollector-webservice/*.py`
 
 # Configuration
