@@ -11,7 +11,7 @@ Install this script
 
 `chmod +x datacollector-webservice/*.py`
 
-# Configure
+# Configuration
 
 Create PostgreSQL data base.
 Edit config.ini file - setup data base connection parameters and web service URL.
