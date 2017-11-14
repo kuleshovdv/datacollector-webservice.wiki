@@ -26,9 +26,20 @@ Create PostgreSQL data base.
 Edit config.ini file - setup data base connection parameters and web service URL.
 
 # Run
+## Linux
 
 `.\dcwebservice.py`
 
+## Windows
+
+`python dcwebservice.py`
+
 # Stop
 
+## Linux
+
 `kill $(cat webservice.ini)`
+
+## Windows
+
+Ctrl-C
