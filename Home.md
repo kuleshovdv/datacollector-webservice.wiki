@@ -40,7 +40,7 @@ Edit config.ini file - setup data base connection parameters and web service URL
 
 ## Linux
 
-`kill $(cat webservice.ini)`
+`kill $(cat webservice.pid)`
 
 ## Windows
 
