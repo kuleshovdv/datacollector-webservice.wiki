@@ -49,9 +49,9 @@ Unfortunately, this Python script can't be run as Windows service.
 
 Security and access delimitation in this web service is based on keys and tokens.
 Keys and tokens are unique identifiers in the UUID format.
-Key provides access to your application from the web service for sending and receiving data.
+Key provides access to your businessmen-application from the web service for sending and receiving data.
 Token is issued by a web service for each transaction and the transmission or reception of data.
-The first key for your application must be specified in parameter `masterkey` of .ini file. In the future, if necessary, add new keys into `keys` table.
+The first key for your businessmen-application must be specified in parameter `masterkey` of .ini file. In the future, if necessary, add new keys into `keys` table.
 
 `INSERT INTO keys (key, tokens_limit) VALUES ({your_UUID}, 0);`
 
@@ -59,7 +59,7 @@ The `tokens_limit` parameter sets a limit on the number of tokens given out by t
 
 # REST API
 
-### Upload master-data from your application
+### Upload master-data from your businessmen-application
 
 Method: `POST`
 
@@ -77,4 +77,39 @@ Body: JSON Array
       }
      ]
 
-Return: PNG image with QR-code for mobile application.
+Return: PNG image with QR-code for mobile application. Show it in your business-application.
+
+### Get collected data from mobile application
+
+First you need to get upload token from web service.
+
+Method: `GET`
+
+Path: `/new/upload`
+
+Headers: `access-key = {Your_key_UUID}`
+
+Return: PNG image with QR-code for mobile application. Show it in your business-application.
+
+Response headers: Token = {UUID_Token}
+
+Collected data can be picked up after the mobile application user scans this QR-code.
+
+Method: `GET`
+
+Path: `/{UUID_Token}/upload`
+
+Headers: `access-key = {Your_key_UUID}`
+
+Return: JSON Array
+
+    [{'barcode' : 'Barcode value',
+      'quantity' : 2,
+      'serials' : [ // Only when serial numbers is coccelded
+                   {'serial' : 'Serial number',
+                    'quantity' : 1},
+                   {'serial' : 'Serial number',
+                    'quantity' : 1}
+                   ]
+      }
+     ]
