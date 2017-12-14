@@ -53,6 +53,23 @@ Key provides access to your application from the web service for sending and rec
 Token is issued by a web service for each transaction and the transmission or reception of data.
 The first key for your application must be specified in parameter `masterkey` of .ini file. In the future, if necessary, add new keys into `keys` table.
 
-`INSERT INTO keys (key, tokens_limit) VALUES ({your UUID}, 0);`
+`INSERT INTO keys (key, tokens_limit) VALUES ({your_UUID}, 0);`
 
 The `tokens_limit` parameter sets a limit on the number of tokens given out by the web service to this key. Unlimited in case of zero.
+
+# REST API
+
+### Upload master-data from your application
+
+Method: `POST`
+Path: `/`
+Headers: `Content-type = application/json, access-key = {Your_key_UUID}`
+Body: JSON Array
+    [{'barcode' : 'Barcode value',
+      'name' : 'Name value,
+      'advanced_name' : 'Not required. For example color, size, etc.',
+      'unit' : 'Not required. For example pcs.',
+      'serial' : true // Not required. Set in true if you need to collect serial numbers
+      }
+     ]
+Return: PNG image with QR-code for mobile application.
