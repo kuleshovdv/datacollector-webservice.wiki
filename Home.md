@@ -9,15 +9,13 @@ Install this script
 
 `git clone https://github.com/kuleshovdv/datacollector-webservice`
 
-## Linux
+### For Linux only
 
 `chmod +x datacollector-webservice/*.py`
 
 # Configuration
 
 Create PostgreSQL data base.
-
-`$ sudo -u postgres psql`
 
 `# CREATE DATABASE datacollector_base;`
 
@@ -28,20 +26,20 @@ Create PostgreSQL data base.
 Edit config.ini file - setup data base connection parameters and web service URL.
 
 # Run
-## Linux
+### Linux
 
 `.\dcwebservice.py`
 
-## Windows
+### Windows
 
 `python dcwebservice.py`
 
 # Stop
 
-## Linux
+### Linux
 
 `kill $(cat webservice.pid)`
 
-## Windows
+### Windows
 
 Ctrl-C
