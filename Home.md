@@ -62,7 +62,9 @@ The `tokens_limit` parameter sets a limit on the number of tokens given out by t
 ### Upload master-data from your application
 
 Method: `POST`
+
 Path: `/`
+
 Headers: `Content-type = application/json, access-key = {Your_key_UUID}`
 
 Body: JSON Array
