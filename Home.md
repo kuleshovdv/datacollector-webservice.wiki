@@ -7,7 +7,7 @@ Run it and scan QR-code below:
 
 Try to collect this barcodes:
 
-![scan it](http://wiki.lineris.ru/_media/pos/raspberrypi3.gif)
+![scan it](https://barcode.tec-it.com/barcode.ashx?translate-esc=off&data=640522710850&code=UPCA&unit=Fit&dpi=96&imagetype=Gif&rotation=0&color=%23000000&bgcolor=%23ffffff&qunit=Mm&quiet=0)
 ![scan it](http://wiki.lineris.ru/_media/pos/tamronnikon.gif)
 ![scan it](http://wiki.lineris.ru/_media/pos/tamronsony.gif)
 ![scan it](http://wiki.lineris.ru/_media/pos/xiaomiband-box.gif)
