@@ -12,6 +12,7 @@ Try to collect this barcodes:
 ![scan it](http://wiki.lineris.ru/_media/pos/tamronsony.gif)
 ![scan it](http://wiki.lineris.ru/_media/pos/xiaomiband-box.gif)
 
+How to unload the collected data into your business-application read more.
 
 # Installation
 
