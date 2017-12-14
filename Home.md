@@ -1,3 +1,10 @@
+# How it work
+
+Install [mobile application](https://goo.gl/muH3zp).
+Run it and scan QR-code below:
+
+![scan it](http://wiki.lineris.ru/_media/pos/downloadqr.png)
+
 # Installation
 
 Preferably to install this script on Linux. Whet it works as daemon.
