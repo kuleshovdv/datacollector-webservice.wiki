@@ -5,6 +5,14 @@ Run it and scan QR-code below:
 
 ![scan it](http://wiki.lineris.ru/_media/pos/downloadqr.png)
 
+Try to collect this barcodes:
+
+![scan it](http://wiki.lineris.ru/_media/pos/raspberrypi3.gif)
+![scan it](http://wiki.lineris.ru/_media/pos/tamronnikon.gif)
+![scan it](http://wiki.lineris.ru/_media/pos/tamronsony.gif)
+![scan it](http://wiki.lineris.ru/_media/pos/xiaomiband-box.gif)
+
+
 # Installation
 
 Preferably to install this script on Linux. Whet it works as daemon.
