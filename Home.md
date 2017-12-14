@@ -1,7 +1,7 @@
 # Installation
 
 Preferably to install this script on Linux. Whet it works as daemon.
-Before install necessary packages
+First install necessary packages:
 
 `pip install cherrypy psycopg2 qrcode pillow`
 
@@ -23,7 +23,7 @@ Create PostgreSQL data base.
 
 `# GRANT ALL ON DATABASE datacollector_base TO datacollector_user;`
 
-Edit config.ini file - setup data base connection parameters and web service URL.
+Edit `config.ini` file - setup data base connection parameters and web service URL.
 
 # Run
 ### Linux
@@ -43,6 +43,7 @@ Edit config.ini file - setup data base connection parameters and web service URL
 ### Windows
 
 Ctrl-C
+
 Unfortunately, this Python script can't be run as Windows service.
 
 # Keys and tokens
@@ -51,6 +52,7 @@ Security and access delimitation in this web service is based on keys and tokens
 Keys and tokens are unique identifiers in the UUID format.
 Key provides access to your businessmen-application from the web service for sending and receiving data.
 Token is issued by a web service for each transaction and the transmission or reception of data.
+
 The first key for your businessmen-application must be specified in parameter `masterkey` of .ini file. In the future, if necessary, add new keys into `keys` table.
 
 `INSERT INTO keys (key, tokens_limit) VALUES ({your_UUID}, 0);`
