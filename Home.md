@@ -105,7 +105,7 @@ Return: JSON Array
 
     [{'barcode' : 'Barcode value',
       'quantity' : 2,
-      'serials' : [ // Only when serial numbers is coccelded
+      'serials' : [ // Only when serial numbers is collected
                    {'serial' : 'Serial number',
                     'quantity' : 1},
                    {'serial' : 'Serial number',
