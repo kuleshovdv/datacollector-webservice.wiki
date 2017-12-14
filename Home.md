@@ -3,7 +3,7 @@
 Install [mobile application](https://goo.gl/muH3zp).
 Run it and scan QR-code below:
 
-![scan it](http://wiki.lineris.ru/_media/pos/downloadqr.png)
+![scan it](https://barcode.tec-it.com/barcode.ashx?translate-esc=off&data=http%3A%2F%2Fdatacollector.lineris.ru%3A8080%2F6ba9f4c0-8197-4a5c-a5b0-7e156e563118%2Fjson&code=MobileQRCode&unit=Fit&dpi=96&imagetype=Gif&rotation=0&color=%23000000&bgcolor=%23ffffff&qunit=Mm&quiet=0&eclevel=L)
 
 Try to collect this barcodes:
 
