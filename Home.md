@@ -59,7 +59,7 @@ The `tokens_limit` parameter sets a limit on the number of tokens given out by t
 
 # REST API
 
-### Upload master-data from your businessmen-application
+### Upload master-data from your business-application
 
 Method: `POST`
 
