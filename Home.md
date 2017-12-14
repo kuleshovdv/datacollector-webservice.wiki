@@ -8,9 +8,9 @@ Run it and scan QR-code below:
 Try to collect this barcodes:
 
 ![scan it](https://barcode.tec-it.com/barcode.ashx?translate-esc=off&data=640522710850&code=UPCA&unit=Fit&dpi=96&imagetype=Gif&rotation=0&color=%23000000&bgcolor=%23ffffff&qunit=Mm&quiet=0)
-![scan it](http://wiki.lineris.ru/_media/pos/tamronnikon.gif)
-![scan it](http://wiki.lineris.ru/_media/pos/tamronsony.gif)
-![scan it](http://wiki.lineris.ru/_media/pos/xiaomiband-box.gif)
+![scan it](https://barcode.tec-it.com/barcode.ashx?translate-esc=off&data=725211167020&code=UPCA&unit=Fit&dpi=96&imagetype=Gif&rotation=0&color=%23000000&bgcolor=%23ffffff&qunit=Mm&quiet=0)
+![scan it](https://barcode.tec-it.com/barcode.ashx?translate-esc=off&data=4960371004716&code=EAN13&unit=Fit&dpi=96&imagetype=Gif&rotation=0&color=%23000000&bgcolor=%23ffffff&qunit=Mm&quiet=0)
+![scan it](https://barcode.tec-it.com/barcode.ashx?translate-esc=off&data=2000000000015&code=EAN13&unit=Fit&dpi=96&imagetype=Gif&rotation=0&color=%23000000&bgcolor=%23ffffff&qunit=Mm&quiet=0)
 
 How to unload the collected data into your business-application read more.
 
