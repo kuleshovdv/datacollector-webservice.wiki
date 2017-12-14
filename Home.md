@@ -64,7 +64,9 @@ The `tokens_limit` parameter sets a limit on the number of tokens given out by t
 Method: `POST`
 Path: `/`
 Headers: `Content-type = application/json, access-key = {Your_key_UUID}`
+
 Body: JSON Array
+
     [{'barcode' : 'Barcode value',
       'name' : 'Name value,
       'advanced_name' : 'Not required. For example color, size, etc.',
@@ -72,4 +74,5 @@ Body: JSON Array
       'serial' : true // Not required. Set in true if you need to collect serial numbers
       }
      ]
+
 Return: PNG image with QR-code for mobile application.
