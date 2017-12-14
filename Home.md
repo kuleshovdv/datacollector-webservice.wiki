@@ -18,8 +18,8 @@ Install this script
 Create PostgreSQL data base.
 
     CREATE DATABASE datacollector_base;
-    CREATE USER datacollector_user WITH password 'dDlRkX9gfG8tnBUfYJavN';`
-    GRANT ALL ON DATABASE datacollector_base TO datacollector_user;`
+    CREATE USER datacollector_user WITH password 'dDlRkX9gfG8tnBUfYJavN';
+    GRANT ALL ON DATABASE datacollector_base TO datacollector_user;
 
 Edit `config.ini` file - setup data base connection parameters and web service URL.
 
