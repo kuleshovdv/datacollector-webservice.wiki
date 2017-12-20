@@ -42,7 +42,7 @@ Edit `config.ini` file - setup data base connection parameters and web service U
 # Run
 ### Linux
 
-`.\dcwebservice.py`
+`./dcwebservice.py`
 
 ### Windows
 
