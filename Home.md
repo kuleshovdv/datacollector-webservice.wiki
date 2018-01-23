@@ -97,7 +97,7 @@ Return: PNG image with QR-code for mobile application. Show it in your business-
 
 ### Get collected data from mobile application
 
-First you need to get upload token from web service.
+First you need to get uploads token from the web service.
 
 Method: `GET`
 
