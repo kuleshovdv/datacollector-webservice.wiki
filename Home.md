@@ -67,7 +67,7 @@ Keys and tokens are unique identifiers in the UUID format.
 Key provides access to your businessmen-application from the web service for sending and receiving data.
 Token is issued by a web service for each transaction and the transmission or reception of data.
 
-The first key for your businessmen-application must be specified in parameter `masterkey` of .ini file. In the future, if necessary, add new keys into `keys` table.
+The first key for your business-application must be specified in parameter `masterkey` of .ini file. In the future, if necessary, add new keys into `keys` table.
 
 `INSERT INTO keys (key, tokens_limit) VALUES ({your_UUID}, 0);`
 
