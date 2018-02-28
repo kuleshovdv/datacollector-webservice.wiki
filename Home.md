@@ -64,7 +64,7 @@ Unfortunately, this Python script can't be run as Windows service.
 
 Security and access delimitation in this web service is based on keys and tokens.
 Keys and tokens are unique identifiers in the UUID format.
-Key provides access to your businessmen-application from the web service for sending and receiving data.
+Key provides access to your business-application from the web service for sending and receiving data.
 Token is issued by a web service for each transaction and the transmission or reception of data.
 
 The first key for your business-application must be specified in parameter `masterkey` of .ini file. In the future, if necessary, add new keys into `keys` table.
