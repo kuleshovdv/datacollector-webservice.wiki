@@ -86,13 +86,13 @@ Headers: `Content-type = application/json, access-key = {Your_key_UUID}`
 Body: JSON Array
 
     [{'barcode' : 'Barcode value',
-      `'name' : 'Name value,`
-      `'advanced_name' : 'Not required. For example color, size, etc.',`
-      `'unit' : 'Not required. For example pcs.',`
-      `'serial' : true, // Not required. Set in true if you need to collect serial numbers`
-      `'serials_valid' : ['serial numbers', 'that mark', 'green color']`
-      `}`
-     `]`
+      'name' : 'Name value,
+      'advanced_name' : 'Not required. For example color, size, etc.',
+      'unit' : 'Not required. For example pcs.',
+      'serial' : true, // Not required. Set in true if you need to collect serial numbers
+      'serials_valid' : ['serial numbers', 'that mark', 'green color']
+      }
+     ]
 
 Return: PNG image with QR-code for mobile application. Show it in your business-application.
 
