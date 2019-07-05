@@ -100,7 +100,7 @@ Return: PNG image with QR-code for mobile application. Show it in your business-
 
 First you need to get uploads token from the web service.
 
-Method: `POST`
+Method: `GET`
 
 Path: `/new/upload`
 
@@ -112,7 +112,7 @@ Response headers: Token = {UUID_Token}
 
 Collected data can be picked up after the mobile application user scans this QR-code.
 
-Method: `GET`
+Method: `POST`
 
 Path: `/{UUID_Token}/upload`
 
