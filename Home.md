@@ -77,7 +77,7 @@ The `tokens_limit` parameter sets a limit on the number of tokens given out by t
 
 ### Upload master-data from your business-application
 
-Method: `GET`
+Method: `POST`
 
 Path: `/`
 
@@ -112,7 +112,7 @@ Response headers: Token = {UUID_Token}
 
 Collected data can be picked up after the mobile application user scans this QR-code.
 
-Method: `POST`
+Method: `GET`
 
 Path: `/{UUID_Token}/upload`
 
