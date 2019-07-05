@@ -77,7 +77,7 @@ The `tokens_limit` parameter sets a limit on the number of tokens given out by t
 
 ### Upload master-data from your business-application
 
-Method: `POST`
+Method: `GET`
 
 Path: `/`
 
@@ -100,7 +100,7 @@ Return: PNG image with QR-code for mobile application. Show it in your business-
 
 First you need to get uploads token from the web service.
 
-Method: `GET`
+Method: `POST`
 
 Path: `/new/upload`
 
