@@ -89,12 +89,12 @@ Headers: `Content-type = application/json, access-key = {Your_key_UUID}`
 
 Body: JSON Array
 
-    [{'barcode' : 'Barcode value',
-      'name' : 'Name value,
-      'advanced_name' : 'Not required. For example color, size, etc.',
-      'unit' : 'Not required. For example pcs.',
-      'serial' : true, // Not required. Set in true if you need to collect serial numbers
-      'serials_valid' : ['serial numbers', 'that mark', 'green color']
+    [{"barcode" : "Barcode value",
+      "name" : "Name value",
+      "advanced_name" : "Not required. For example color, size, etc.",
+      "unit" : "Not required. For example pcs.",
+      "serial" : true, // Not required. Set in true if you need to collect serial numbers
+      "serials_valid" : ["serial numbers", "that mark", "green color"]
       }
      ]
 
@@ -124,13 +124,13 @@ Headers: `access-key = {Your_key_UUID}`
 
 Return: JSON Array
 
-    [{'barcode' : 'Barcode value',
-      'quantity' : 2,
-      'serials' : [ // Only when serial numbers is collected
-                   {'serial' : 'Serial number',
-                    'quantity' : 1},
-                   {'serial' : 'Serial number',
-                    'quantity' : 1}
+    [{"barcode" : "Barcode value",
+      "quantity" : 2,
+      "serials" : [ // Only when serial numbers is collected
+                   {"serial" : "Serial number",
+                    "quantity" : 1},
+                   {"serial" : "Serial number",
+                    "quantity" : 1}
                    ]
       }
      ]
