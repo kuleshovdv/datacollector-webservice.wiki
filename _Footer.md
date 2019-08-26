@@ -1,1 +1,1 @@
-Support: info@lineris.ru
+Support: support@lineris.ru
