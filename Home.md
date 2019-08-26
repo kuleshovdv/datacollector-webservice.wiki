@@ -21,7 +21,7 @@ How to unload the collected data into your business-application read more.
 # Installation
 
 Preferably to install this script on Linux. Whet it will working as daemon.
-First install necessary packages:
+First install necessary Python modules:
 
 `pip install cherrypy psycopg2 qrcode pillow`
 
