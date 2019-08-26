@@ -13,6 +13,7 @@ Try to collect this barcodes:
 ![scan it](https://barcode.tec-it.com/barcode.ashx?translate-esc=off&data=2000000000015&code=EAN13&unit=Fit&dpi=96&imagetype=Gif&rotation=0&color=%23000000&bgcolor=%23ffffff&qunit=Mm&quiet=0)
 
 Try this barcode for collecting products with serial id:
+
 ![scan it](https://barcode.tec-it.com/barcode.ashx?translate-esc=off&data=6456813472345&code=EAN13&unit=Fit&dpi=96&imagetype=Gif&rotation=0&color=%23000000&bgcolor=%23ffffff&qunit=Mm&quiet=0)
 
 
