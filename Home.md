@@ -25,17 +25,19 @@ PostgreSQL 9.6 or higher and Python 2.7 is required.
 Preferably to install this script on Linux. Whet it will working as daemon.
 First install necessary Python modules:
 
-`pip install cherrypy psycopg2 qrcode pillow configparser`
+    pip install cherrypy psycopg2 qrcode pillow configparser
 
 Install this script
 
     git clone https://github.com/kuleshovdv/datacollector-webservice
-    cd datacollector-webservice
+
+Remove .ini file from git index
+
     git rm --cached config.ini
 
 ### For Linux only
 
-`chmod +x datacollector-webservice/*.py`
+    chmod +x datacollector-webservice/*.py
 
 # Configuration
 
