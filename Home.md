@@ -29,7 +29,8 @@ First install necessary Python modules:
 
 Install this script
 
-`git clone https://github.com/kuleshovdv/datacollector-webservice`
+    git clone https://github.com/kuleshovdv/datacollector-webservice
+    git rm --cached config.ini
 
 ### For Linux only
 
