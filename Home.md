@@ -118,7 +118,7 @@ Path: `/new/upload`
 
 Headers: `access-key = {Your_key_UUID}`
 
-Optional harameter: `webhook = http://url.for/your_service/get/method`
+Optional parameter: `webhook = http://url.for/your_service/get/method`
 
 Return: PNG image with QR-code for mobile application. Show it in your business-application.
 
