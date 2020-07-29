@@ -122,7 +122,7 @@ Optional parameter: `webhook = http://url.for/your_service/get/method`
 
 Return: PNG image with QR-code for mobile application. Show it in your business-application.
 
-Response headers: Token = {UUID_Token}
+Response headers: `Token = {UUID_Token}`
 
 When mobile application will post collected data this service call webhook URL by GET method with `token` parameter.
 
