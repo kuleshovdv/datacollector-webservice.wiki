@@ -16,6 +16,10 @@ Try this barcode for collecting products with serial id (for example mobile phon
 
 ![scan it](https://barcode.tec-it.com/barcode.ashx?translate-esc=off&data=6456813472345&code=EAN13&unit=Fit&dpi=96&imagetype=Gif&rotation=0&color=%23000000&bgcolor=%23ffffff&qunit=Mm&quiet=0)
 
+GS1-Datamatrix: GTIN and Serial
+
+![scan it](https://barcode.tec-it.com/barcode.ashx?data=0102000000000015218147621746883475&code=DataMatrix&multiplebarcodes=false&translate-esc=false&unit=Fit&dpi=96&imagetype=Gif&rotation=0&color=%23000000&bgcolor=%23ffffff&codepage=&qunit=Mm&quiet=0&dmsize=Default)
+
 How to unload the collected data into your business-application read more.
 
 # Installation
