@@ -95,7 +95,7 @@ The `tokens_limit` parameter sets a limit on the number of tokens given out by t
 
 Method: `POST`
 
-Path: `/`
+Path: `/download`
 
 Headers: `Content-type = application/json, access-key = {Your_key_UUID}`
 
