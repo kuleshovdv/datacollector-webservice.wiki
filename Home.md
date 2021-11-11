@@ -27,9 +27,10 @@ How to unload the collected data into your business-application read more.
 PostgreSQL 9.6 or higher and Python 2.7 is required.
 
 Preferably to install this script on Linux. Whet it will working as daemon.
-First install necessary Python modules:
 
-    pip install cherrypy psycopg2 qrcode pillow configparser
+Install necessary Python modules:
+
+    pip install cherrypy psycopg2 qrcode pillow configparser requests
 
 Install this script
 
@@ -42,6 +43,7 @@ Remove .ini file from git index
 ### For Linux only
 
     chmod +x datacollector-webservice/*.py
+    sudo apt install libpq-dev
 
 # Configuration
 
