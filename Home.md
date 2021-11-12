@@ -60,8 +60,6 @@ Edit `config.ini` file - setup data base connection parameters and web service U
 
 `./dcwebservice.py`
 
-Also you can create [systemd](https://freedesktop.org/wiki/Software/systemd/) unit for launch daemon on system start.
-
 ### Windows
 
 `python dcwebservice.py`
