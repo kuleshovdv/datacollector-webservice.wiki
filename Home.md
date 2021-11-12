@@ -99,7 +99,7 @@ and create service in [systemd](https://systemd.io/). Example:
 
 Don't run this script with root privilege. If you want get access via http 80 port just remap iptables like this:
 
-``iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-port 8080
+    iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-port 8080
 
 For deploy in Internet we recommend [reverse-proxing via Nginx](https://docs.cherrypy.dev/en/latest/deploy.html#id4). Also you can configure SSL and HTTPS protocol in Nginx server.
 
