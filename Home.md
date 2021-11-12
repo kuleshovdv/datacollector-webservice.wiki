@@ -47,7 +47,7 @@ Remove .ini file from git index
 
 # Configuration
 
-Create PostgreSQL data base.
+Create PostgreSQL data base. Run **psql** console and type this commands:
 
     CREATE DATABASE datacollector_base;
     CREATE USER datacollector_user WITH password 'dDlRkX9gfG8tnBUfYJavN';
