@@ -84,20 +84,18 @@ If you need to working only in your LAN we recommend run our script as daemon in
 `run_as_daemon = True`
 and create service in [systemd](https://systemd.io/). Example:
 
-`[Unit]`
-`Description=dcweb`
-`After=postgresql.service`
-
-`[Service]`
-`ExecStart=/usr/bin/python /opt/datacollector-webservice/dcwebservice.py`
-`Type=forking`
-`WorkingDirectory=/opt/datacollector-webservice`
-`PIDFile=/opt/datacollector-webservice/webservice.pid`
-`User=kuld`
-`Group=kuld`
-
-`[Install]`
-`WantedBy=multi-user.target`
+    [Unit]
+    Description=dcweb
+    After=postgresql.service
+    [Service]
+    ExecStart=/usr/bin/python /opt/datacollector-webservice/dcwebservice.py
+    Type=forking
+    WorkingDirectory=/opt/datacollector-webservice
+    PIDFile=/opt/datacollector-webservice/webservice.pid
+    User=kuld
+    Group=kuld
+    [Install]
+    WantedBy=multi-user.target
 
 Don't run this script with root privilege. If you want get access via http 80 port just remap iptables like this:
 
