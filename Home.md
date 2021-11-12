@@ -82,7 +82,7 @@ Unfortunately, this Python script can't be run as Windows service.
 
 If you need to working only in your LAN we recommend run our script as daemon in Linux machine. Just type in config.ini file 
 `run_as_daemon = True`
-and create service in [systemd](https://systemd.io/). Example:
+and create service in [systemd](https://systemd.io/) for autorun. Example:
 
     [Unit]
     Description=dcweb
