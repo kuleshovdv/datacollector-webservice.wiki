@@ -24,13 +24,11 @@ How to unload the collected data into your business-application read more.
 
 # Installation
 
-PostgreSQL 9.6 or higher and Python 2.7 is required.
-
-Preferably to install this script on Linux. Whet it will working as daemon.
+Linux, Redis and Python 3 is required.
 
 Install necessary Python modules:
 
-    pip install cherrypy psycopg2 qrcode pillow configparser requests
+    pip3 install cherrypy qrcode redis configparser
 
 Install this script
 
@@ -40,41 +38,25 @@ Remove .ini file from git index
 
     git rm --cached config.ini
 
-### For Linux only
+Make python scripts executable
 
     chmod +x datacollector-webservice/*.py
-    sudo apt install libpq-dev
 
 # Configuration
 
-Create PostgreSQL data base. Run **psql** console and type this commands:
-
-    CREATE DATABASE datacollector_base;
-    CREATE USER datacollector_user WITH password 'dDlRkX9gfG8tnBUfYJavN';
-    GRANT ALL ON DATABASE datacollector_base TO datacollector_user;
-
-Edit `config.ini` file - setup data base connection parameters and web service URL.
+Edit `config.ini` file - setup web service URL.
 
 # Run
-### Linux
 
 `./dcwebservice.py`
 
-### Windows
-
-`python dcwebservice.py`
-
 # Stop
 
-### Linux
+Press Ctrl-C from standard mode or type
 
 `kill $(cat webservice.pid)`
 
-### Windows
-
-Ctrl-C
-
-Unfortunately, this Python script can't be run as Windows service.
+for daemon mode
 
 # Deploy
 
